@@ -26,12 +26,12 @@
 
 ## 💼 Experience
 
-**Associate Full-Stack Developer** @ Techennia *(Apr 2026 - Present)*
+**Associate Full-Stack Developer** @ Techennia *(Apr 2026 – Dec 2026)*
 
-* Contributing to a fashion-based chat application with AI-powered fashion recommendations and a Hospital Management System
-* Developing scalable backend services using .NET and Dapper, along with responsive frontend modules using TypeScript
-* Building and optimizing application features, business logic, and backend performance
-* Integrating Hugging Face models and exploring ML techniques for personalized user interactions and recommendations
+* Contributed to the development of a Hospital Management System and an AI-powered fashion chat application with personalized fashion recommendations.
+* Developed backend services using C#/.NET and Dapper ORM, along with frontend functionality using TypeScript.
+* Built and optimized application features, business logic, and backend services to support project requirements.
+* Integrated Hugging Face models and explored machine learning techniques to power personalized recommendations and AI-driven user interactions.
 
 **SDE Intern** @ One Place Solar *(Jul 2025 - Jan 2026)*
 
